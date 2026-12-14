@@ -24,6 +24,6 @@ URL pattern: `https://images.unsplash.com/photo-<id>?auto=format&fit=crop&w=...`
 | Blog 2 | 1449247666642-264389f5f5b1 | Hand holding a cardboard box |
 | Blog 3 | 1730154838368-c37b1fdebcf6 | Room with boxes and plants |
 
-Fonts: Barlow and Barlow Condensed (SIL Open Font License), self-hosted in `assets/fonts/`.
+Fonts: Barlow and Barlow Condensed (SIL Open Font License), self-hosted in `public/assets/fonts/`.
 
 Placeholder claims on the page that must be replaced with real figures: the 4.9/5 rating and 1 200+ reviews, 100 M Ft insurance, 12 years / 8 000 moves, 2-hour callback, 48-hour damage settlement, prices in the FAQ, all testimonials and names, address, phone and e-mail.

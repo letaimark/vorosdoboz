@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers config: serves the static site in ./public.
+  // No build step; `npx wrangler deploy` uploads the folder as-is.
+  "name": "vorosdoboz",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
