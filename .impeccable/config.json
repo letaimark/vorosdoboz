@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "oversized-h1",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-14T13:30:43.740Z",
+        "reason": "Brief pins the inspo: huge condensed uppercase hero headline; 90px is under the 6rem display cap."
+      }
+    ]
+  }
+}
